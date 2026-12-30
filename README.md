@@ -65,4 +65,4 @@ Python, PySpark, Parquet, Google Colab
 ## What's next
 
 - **Version 2:** add customer and product tables and build a star schema
-- **Version 3:** move it to Microsoft Fabric, load only new orders each night, and build a Power BI report
+- **Version 3:** move it to Databricks, load only new orders each night, and build a Power BI report
