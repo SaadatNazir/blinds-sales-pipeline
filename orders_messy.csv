@@ -1,0 +1,66 @@
+order_id,customer,city,product,qty,price,order_date
+1044,Ella Frost,Hull,Roller,3,£40,12/12/2026
+1052,Adam Cole,York,venetian,3,£55,17/12/2026
+1025,Omar Reid,York, roller,4,40,12/11/2026
+1031,Ella Frost,Hull,shutter,1,"£1,200",22/11/2026
+1006,Adam Cole,York,Shutter ,1,"£1,200",21/10/2026
+1038,Ella Frost,Hull,Wood,4,90,21/11/2026
+1060,Adam Cole,York, roller,2,40,16/12/2026
+1048,Adam Cole,York, roman,3,120,16/12/2026
+1004,Sara Hill,Leeds,Roller,4,£40,03/10/2026
+1059,Omar Reid,York,WOOD,3,90,12/12/2026
+1002,Sara Hill,Leeds,Roller,1,40,12/10/2026
+1019,Tom Pike,Leeds,,1,90,25/10/2026
+1057,Tom Pike,Leeds,Wood ,1,£90,01/12/2026
+1045,Omar Reid,York,Wood,1,£90,28/12/2026
+1047,Tom Pike,Leeds,Wood,1,£90,05/12/2026
+1022,Adam Cole,York,SHUTTER,1,"£1,200",16/11/2026
+1013,Ella Frost,Hull,Roman ,4,120,19/10/2026
+1023,Adam Cole,York, roller,3,£40,21/11/2026
+1054,Ben Shaw,Leeds,venetian,3,£55,21/12/2026
+1036,Omar Reid,York,Venetian,3,£55,05/11/2026
+1018,Ella Frost,Hull,Roller,3,40,05/10/2026
+1027,Ben Shaw,Leeds,Roman,2,120,24/11/2026
+1001,Omar Reid,York, shutter,1,"£1,200",13/10/2026
+1034,Ben Shaw,Leeds,Roller,2,40,09/11/2026
+1049,Zara Khan,Hull,Wood,2,£90,17/12/2026
+1003,Sara Hill,Leeds,Shutter,1,"£1,200",07/10/2026
+1031,Ella Frost,Hull,shutter,1,"£1,200",22/11/2026
+1012,Sara Hill,Leeds,VENETIAN,4,55,22/10/2026
+1040,,Leeds,roller,3,40,20/11/2026
+1056,Ben Shaw,Leeds,ROMAN,2,120,07/12/2026
+1035,Mia Ward,Sheffield,Roller,4,£40,18/11/2026
+1039,Ella Frost,Hull,,1,40,07/11/2026
+1033,Adam Cole,York,Roller,2,£40,22/11/2026
+1058,Mia Ward,Sheffield,Wood,2,£90,23/12/2026
+1037,Sara Hill,Leeds,Wood,4,90,13/11/2026
+1041,Sara Hill,Leeds,Roller,2,40,18/12/2026
+1011,Ben Shaw,Leeds,Wood,1,£90,19/10/2026
+1032,Ella Frost,Hull,Shutter,1,"£1,200",05/11/2026
+1026,Zara Khan,Hull,venetian,4,55,02/11/2026
+1007,Sara Hill,Leeds,Venetian,4,£55,02/10/2026
+1015,Zara Khan,Hull,Venetian,2,55,03/10/2026
+1030,Ella Frost,Hull,Roman ,3,£120,23/11/2026
+1009,Ella Frost,Hull,Roller,1,40,19/10/2026
+1017,Tom Pike,Leeds,Roller,1,40,04/10/2026
+1053,Omar Reid,York,Shutter,1,"£1,200",12/12/2026
+1024,Tom Pike,Leeds,Roller,4,£40,22/11/2026
+1055,Ben Shaw,Leeds,,2,55,26/12/2026
+1042,Adam Cole,York,shutter,1,"£1,200",20/12/2026
+1046,Tom Pike,Leeds,Shutter,1,"£1,200",15/12/2026
+1010,Mia Ward,Sheffield,Venetian,2,55,04/10/2026
+1050,Omar Reid,York,Roller,1,40,25/12/2026
+1008,Ben Shaw,Leeds,roller,2,£40,10/10/2026
+1009,Ella Frost,Hull,Roller,1,40,19/10/2026
+1020,,York,Wood,3,90,20/10/2026
+1060,Adam Cole,York, roller,2,40,16/12/2026
+1014,Tom Pike,Leeds,wood,2,£90,26/10/2026
+1013,Ella Frost,Hull,Roman ,4,120,19/10/2026
+1028,Ben Shaw,Leeds,WOOD,4,90,03/11/2026
+1029,Zara Khan,Hull,Wood,3,90,05/11/2026
+1043,Sara Hill,Leeds, Roller,2,N/A,20/12/2026
+1005,Ben Shaw,Leeds,Roller,4,40,02/10/2026
+1021,Tom Pike,Leeds,Venetian,4,55,03/11/2026
+1029,Zara Khan,Hull,Wood,3,90,05/11/2026
+1051,Mia Ward,Sheffield, shutter,1,"£1,200",28/12/2026
+1016,Mia Ward,Sheffield,Venetian,3,55,24/10/2026
