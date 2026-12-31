@@ -82,16 +82,63 @@ Retail brings in slightly more money, but a trade order is worth much more: abou
 
 After building it, I checked that there were still 60 orders, £20,310 in sales, and no order without an ID.
 
+## Version 3: it runs by itself every night
+
+In versions 1 and 2, I had to run every step by hand. In version 3, `pipeline.py` does it. Each night it looks for a new file, cleans it, checks it, updates the tables and writes down what it did.
+
+```
+bronze (as it arrived)  ->  silver (clean)  ->  gold (star schema)
+```
+
+**The problems, and how I solved them**
+
+| Problem | Solution |
+|---|---|
+| A new file can overwrite the old one | Each delivery gets its own dated folder in bronze, and bronze is never changed |
+| The pipeline doesn't know which files are new | A bookmark file lists every folder already loaded |
+| A new file has new orders and corrections to old ones | An upsert: new orders are added, known orders are replaced |
+| A broken file could put wrong numbers in the reports | Checks stop the run before anything reaches the reports |
+| It can fail when nobody is watching | It tries 3 times and writes everything in a log |
+| Somebody has to press Run | A timer (Windows Task Scheduler) starts it every night |
+
+**Decisions I made**
+
+- The bookmark is a list of folders, not just the last date. If a file arrives late, a date would skip it without any warning
+- The bookmark is updated last. If the run crashes halfway, the file is loaded again the next night, and the upsert makes that safe
+- Folders use the date a file arrived. Reports use the date of the order
+
+**How I tested it**
+
+| File | What was in it | Orders after | Total sales |
+|---|---|---|---|
+| 30 December | The first 65 messy rows | 60 | £20,310 |
+| 31 December | 5 new orders, 2 corrections, 1 duplicate | 65 | £22,095 |
+| 1 January | 4 new orders, 1 correction, 1 duplicate | 69 | £22,865 |
+
+- I ran it again with nothing new, and it changed nothing
+- I put the same order in twice on purpose, and the checks stopped it
+
+**What it doesn't do yet**
+
+- If an older file arrives late and has an order that was corrected since, the older version would replace the newer one
+- The log has to be read. It doesn't send a message when a run fails
+
 ## How to run it
 
-1. Open `01_clean_orders.ipynb` or `02_star_schema.ipynb` in Google Colab
-2. Upload the CSV files to the files panel. Version 1 needs `orders_messy.csv`, and version 2 needs all three
+**The notebooks, in Google Colab**
+
+1. Open `01_clean_orders.ipynb`, `02_star_schema.ipynb` or `03_pipeline.ipynb`
+2. Upload the CSV files to the files panel. Version 1 needs `orders_messy.csv`, version 2 also needs `customers.csv` and `products.csv`, and version 3 needs all five
 3. Click Runtime, then Run all
+
+**The pipeline, on Linux or WSL**
+
+It needs Python, Java 21 and PySpark.
+
+1. Put each file in its bronze folder: `bronze/orders/2026-12-30/orders.csv`, `bronze/customers/2026-12-30/customers.csv` and `bronze/products/2026-12-30/products.csv`
+2. Run `python pipeline.py`
+3. Read `pipeline.log` to see what happened
 
 ## Tools
 
-Python, PySpark, Parquet, Google Colab
-
-## What's next
-
-- **Version 3:** make it run by itself every night, load only new orders, and stop if the numbers are wrong
+Python, PySpark, Parquet, Google Colab, Linux (WSL), Windows Task Scheduler
